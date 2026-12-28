@@ -32,7 +32,10 @@ completed
 4. Upload
 
 ## What I Learned
-(Add as you build)
+I learned how to programe the esp32 and work with it then i learned
+each component specification how they are working atlast i get to 
+know about the embedded system 
+
 
 ## Author
 Jasvanth D
